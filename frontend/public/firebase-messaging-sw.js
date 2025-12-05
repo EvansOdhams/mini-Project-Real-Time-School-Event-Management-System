@@ -23,8 +23,6 @@ messaging.onBackgroundMessage((payload) => {
   const notificationTitle = payload.notification?.title || 'New Update'
   const notificationOptions = {
     body: payload.notification?.body || '',
-    icon: '/vite.svg',
-    badge: '/vite.svg',
   }
 
   self.registration.showNotification(notificationTitle, notificationOptions)

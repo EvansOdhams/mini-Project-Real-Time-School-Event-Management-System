@@ -36,8 +36,6 @@ export function useNotifications() {
         try {
           new Notification(payload.notification.title || 'New Update', {
             body: payload.notification.body,
-            icon: '/vite.svg',
-            badge: '/vite.svg',
           })
         } catch (error) {
           console.warn('Failed to show notification:', error)
