@@ -1,0 +1,124 @@
+.calendar-view {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+@media (max-width: 768px) {
+  .calendar-view {
+    grid-template-columns: 1fr;
+  }
+}
+
+.calendar-container {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.event-calendar {
+  width: 100%;
+  border: none;
+  font-family: inherit;
+}
+
+.event-calendar .react-calendar__tile {
+  padding: 8px;
+  border-radius: 8px;
+  position: relative;
+}
+
+.event-calendar .react-calendar__tile:hover {
+  background: #f1f5f9;
+}
+
+.event-calendar .react-calendar__tile--active {
+  background: #2563eb;
+  color: white;
+}
+
+.event-calendar .react-calendar__tile.has-events {
+  background: #eff6ff;
+}
+
+.event-calendar .react-calendar__tile.has-events.react-calendar__tile--active {
+  background: #2563eb;
+}
+
+.calendar-event-indicator {
+  position: absolute;
+  bottom: 4px;
+  right: 4px;
+}
+
+.calendar-event-count {
+  display: inline-block;
+  background: #2563eb;
+  color: white;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  font-size: 10px;
+  line-height: 18px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.react-calendar__tile--active .calendar-event-count {
+  background: white;
+  color: #2563eb;
+}
+
+.calendar-events-list {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.calendar-events-list h3 {
+  margin: 0 0 16px;
+  color: #0f172a;
+}
+
+.calendar-events-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.calendar-event-card {
+  padding: 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 150ms ease;
+}
+
+.calendar-event-card:hover {
+  border-color: #2563eb;
+  background: #f8fafc;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.calendar-event-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.calendar-event-card h4 {
+  margin: 0 0 8px;
+  color: #0f172a;
+  font-size: 1.1rem;
+}
+
+.calendar-event-card .muted {
+  margin: 4px 0;
+  font-size: 0.9rem;
+}
+
